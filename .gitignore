@@ -1,0 +1,4 @@
+backend/.env
+backend/node_modules/
+mobile/build/
+mobile/.dart_tool/
